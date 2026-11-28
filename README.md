@@ -1,5 +1,7 @@
 # Family Tree
 
+> **Get the build:** [`FamilyTree-1.0.0.zip`](../../releases/latest) — unzip and double-click, no install.
+
 **Stop asking "what spawned this" and "who popped up this ad". Watch the process family tree live.**
 
 Most tools tell you what is running. Family Tree tells you *who spawned it* and *which process popped up that dialog*. It draws the parent-child process tree in real time, and highlights the exact process responsible when a new popup appears.
